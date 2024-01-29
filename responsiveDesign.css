@@ -4,7 +4,7 @@
 @media only screen and (min-width:768px) and (max-width:1023px){
 
     #my-image img{
-        width: 80%;
+        width: 80%; 
         height: 80%;
         border-radius: 50%;
     }
@@ -62,7 +62,7 @@
     
 }
 
-@media only screen and (min-width:320px) and (max-width:767px){
+@media only screen and (min-width:220px) and (max-width:767px){
 
     .section-heading span{
         font-size: 30px;
@@ -100,21 +100,36 @@
         width: 93%;
     }
 
+    .timeline-box::after{
+        display: none;
+    }
+
     #timeline-divider{
         top: 10%;
+        left: 8%;
         height: 87%;
+        display: none;
     }
 
-    .timeline-box::after {
+    /* .timeline-box::after {
         top: 88%;
-    }
+    } */
 
-    .timeline-box:nth-child(2n)::after {
-        left: -11%;
-    }
-
-    .timeline-box:nth-child(2n+1)::after {
+    /* .timeline-box:nth-child(2n+1)::after {
         right: -10.5%;
+    } */ 
+
+    .timeline-box{
+        left: 12% !important;
+        width: 80%;
+    }
+
+    /* .timeline-box:nth-child(2n){
+        left: 12%;
+    } */
+
+    html{
+        font-size: 15px;
     }
 
     .experience-company-name{
@@ -152,38 +167,37 @@
     }
 
     #contact-form input,textarea {
-    max-width: 90%;
-    margin: 10px;
-    padding: 6px 15px;
-    width: 75%;
-    font-size: 0.9rem;
-   }
+        max-width: 90%;
+        margin: 10px;
+        padding: 6px 15px;
+        width: 75%;
+        font-size: 0.9rem;
+    }
 
-   #contact-form button[type="submit"] {
-    font-size: 0.77rem;
-    margin-left: 4%;
-    border-radius: 4.5px;
-  }
+    #contact-form button[type="submit"] {
+        font-size: 0.77rem;
+        margin-left: 4%;
+        border-radius: 4.5px;
+    }
+ 
+    #contact .social-icons li a i {
+        font-size: 1rem;
+        margin: 33px 10px 10px;
+        padding: 0.5px;
+        border-radius: 50%;
+    }
 
-  #contact .social-icons li a i {
-    font-size: 1rem;
-    margin: 33px 10px 10px;
-    padding: 0.5px;
-    border-radius: 50%;
-  }
+    #my-details-container p {
+        font-size: 0.9rem;
+        width: 94%;
+    }
 
-  #my-details-container p {
-    font-size: 0.9rem;
-    width: 94%;
-}
-
- .footertext h6 {
-    font-size: 11px;
-    font-family: cursive;
-    letter-spacing: 1px;
-    word-spacing: 0;
-    width: 100%;
- }
-
+    .footertext h6 {
+        font-size: 11px;
+        font-family: cursive;
+        letter-spacing: 1px;
+        word-spacing: 0;
+        width: 100%;
+    }
 
 }
