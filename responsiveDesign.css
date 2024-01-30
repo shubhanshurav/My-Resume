@@ -79,13 +79,13 @@
     }
 
     #about-para{
-        font-size: 0.90rem;
-        width: 79%;
+        font-size: 1.1rem;
+        width: 85%;
     }
 
     .skill-progress{
         height: 2rem;
-        width: 14rem;
+        width: 18rem;
     }
 
     /* .skill-name span{
@@ -93,7 +93,7 @@
     } */
 
     .experience-designation {
-        font-size: 0.85rem;
+        font-size: 1.3rem;
     }
    
     .timeline{
@@ -133,12 +133,12 @@
     }
 
     .experience-company-name{
-        font-size: 0.65rem;
+        font-size: 0.98rem;
         font-weight: 400;
     }
 
     .experience-duration{
-        font-size: 0.7rem;
+        font-size: 0.9rem;
     }
 
     .timeline-logo{
@@ -146,7 +146,7 @@
     }
 
     .timeline-logo img {
-        width: 55%;
+        width: 66%;
         float: left;
         margin: 5px;
         border-radius: 8px;
