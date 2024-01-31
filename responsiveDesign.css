@@ -80,13 +80,21 @@
     }
 
     #about-para{
+        padding-top: 3vh;
         font-size: 1.3rem;
+    }
+
+    .skills-display {
         width: 85%;
+        padding: 5px;
     }
 
     .skill-progress{
         height: 2rem;
-        width: 18rem;
+        display: flex;
+        flex-wrap: wrap;
+        width: 9rem;
+        margin: 10px;
     }
 
     /* .skill-name span{
@@ -112,22 +120,10 @@
         display: none;
     }
 
-    /* .timeline-box::after {
-        top: 88%;
-    } */
-
-    /* .timeline-box:nth-child(2n+1)::after {
-        right: -10.5%;
-    } */ 
-
     .timeline-box{
         left: 12% !important;
         width: 80%;
     }
-
-    /* .timeline-box:nth-child(2n){
-        left: 12%;
-    } */
 
     html{
         font-size: 15px;
@@ -143,34 +139,22 @@
     }
 
     .timeline-logo{
-       left: -20px;
-    }
-
-    .timeline-logo img {
-        width: 66%;
-        float: left;
-        margin: 5px;
-        border-radius: 8px;
+       left: -15px;
     }
 
     #contact-container {
         display: inline-block;
     }
 
-    #my-details-container {
-        width: 95%;
-        padding-top: 50px;
-        margin-left: 6%;
-    }
-
     #contact-form-container{
-         width: 100%; 
+         width: 90%;
+         padding-left: 4rem;
     }
 
     #contact-form input,textarea {
         max-width: 90%;
-        margin: 10px;
-        padding: 6px 15px;
+        margin: auto;
+        padding: 16px 15px;
         width: 75%;
         font-size: 0.9rem;
     }
@@ -202,3 +186,6 @@
     }
 
 }
+
+
+
