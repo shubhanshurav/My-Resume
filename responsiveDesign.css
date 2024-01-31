@@ -18,7 +18,7 @@
     }
 
     #about-para{
-        font-size: 0.95rem;
+        font-size: 1.2rem;
     }
 
     .skill-name span{
@@ -76,10 +76,11 @@
     #my-image{
         height: 10rem;
         width: 10rem;
+        margin-top: -6vh;
     }
 
     #about-para{
-        font-size: 1.1rem;
+        font-size: 1.3rem;
         width: 85%;
     }
 

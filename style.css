@@ -65,7 +65,7 @@ body {
 /* Name and Social Icons*/
 
 #name-social-container {
-    margin-top: 20vh;
+    margin-top: 5vh;
 }
 
 #my-name {
@@ -549,12 +549,6 @@ section:nth-child(2n + 1) {
     /* background-image: linear-gradient(50deg, #2857a4 0%, #403066 74%); */
     color: white;
     padding-bottom: 40px;
-
-    /* background-image: url(images/waterimg3.png);
-    background-size: cover;
-    background-position: center;
-    /* background-attachment: fixed; */
-    /* padding-top: 1.2rem; */
 }
 
 #contact h1,
@@ -697,7 +691,7 @@ button:focus {
 /*common color classes */
 
 .text-highlight {
-    color: #2857a4;
+    color: #e68a08;
     font-weight: 600;
 }
 
