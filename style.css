@@ -461,13 +461,13 @@ section:nth-child(2n + 1) {
     } 
     
     #project3{
-        background-image:linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.6)), url(./img/eshop.png);
+        background-image:linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.6)), url(./img/youtube.png);
         background-repeat: no-repeat;
     }
     
     #project4{
         /* margin-left: 120px; */
-        background-image:linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.6)), url(./img/youtube.png);
+        background-image:linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.6)), url(./img/eshop.png);
         background-repeat: no-repeat;
     }
     #project5{
