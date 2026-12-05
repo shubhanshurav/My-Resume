@@ -1,602 +1,1005 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shubhanshu Rao</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="responsiveDesign.css">
-    <link rel="shortcut icon" href="./img/logo.png">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Tangerine">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.5.0/css/all.css"
-        integrity="sha384-B4dIYHKNBt8Bc12p+WXckhzcICo0wtJAoU8YZTY5qE0Id1GSseTk6S+L3BlXeVIU" crossorigin="anonymous">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shubhanshu Rao | Software Engineer</title>
+<meta name="description" content="Shubhanshu Rao is a software engineer in Noida who builds web apps, mobile apps and the backends behind them.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#1E1F22">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=DM+Sans:opsz,wght@9..40,400..700&display=swap">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/devicon/2.16.0/devicon.min.css">
+<style>
+:root {
+  --page: #1E1F22;
+  --band: #17181A;
+  --surface: #26282C;
+  --line: rgba(255, 255, 255, 0.08);
+  --line-strong: rgba(255, 255, 255, 0.16);
+  --text: #ECE9E2;
+  --muted: #A5A29A;
+  --gold: #F2C230;
+  --gold-soft: rgba(242, 194, 48, 0.12);
+  --ink: #1A1A1A;
+  --error: #FF9A85;
+  --radius: 16px;
+  --radius-photo: 24px;
+  --pill: 999px;
+  --display: "Bricolage Grotesque", "DM Sans", system-ui, sans-serif;
+  --body: "DM Sans", system-ui, sans-serif;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --nav-h: 76px;
+  --gutter: clamp(20px, 4vw, 40px);
+  --section: clamp(72px, 9vw, 120px);
+  --dots: radial-gradient(circle at 1px 1px, rgba(255, 255, 255, 0.07) 1px, transparent 1.5px);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-padding-top: 72px; -webkit-text-size-adjust: 100%; }
+body { position: relative; margin: 0; background: var(--page); color: var(--text); font: 400 1rem/1.65 var(--body); -webkit-font-smoothing: antialiased; }
+h1, h2, h3, h4 { margin: 0; font-family: var(--display); line-height: 1.12; letter-spacing: -0.02em; }
+p, dl, dd { margin: 0; }
+ul, ol { margin: 0; padding: 0; list-style: none; }
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+main:focus { outline: none; }
+
+.container { width: min(100% - 2 * var(--gutter), 1200px); margin-inline: auto; }
+.section { padding-block: var(--section); }
+.section--band { background: var(--band); }
+.skip-link { position: fixed; top: 12px; left: 12px; z-index: 100; padding: 10px 18px; border-radius: var(--pill); background: var(--gold); color: var(--ink); font-weight: 600; transform: translateY(-200%); }
+.skip-link:focus { transform: none; }
+.top-sentinel { position: absolute; top: 0; left: 0; width: 1px; height: 96px; pointer-events: none; }
+
+.sec-head { margin-bottom: clamp(40px, 5vw, 64px); text-align: center; }
+.sec-head--left { margin-bottom: 28px; text-align: left; }
+.sec-title { position: relative; display: inline-flex; align-items: center; gap: 14px; padding-bottom: 18px; font-size: clamp(1.75rem, 3.4vw, 2.75rem); font-weight: 700; }
+.sec-title i { color: var(--gold); font-size: 0.86em; }
+.sec-title::after { content: ""; position: absolute; left: 50%; bottom: 0; width: 64px; height: 4px; margin-left: -32px; border-radius: var(--pill); background: var(--gold); }
+.sec-head--left .sec-title::after { left: 0; margin-left: 0; }
+
+.btn { position: relative; isolation: isolate; display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 0 26px; overflow: hidden; border: 1px solid transparent; border-radius: var(--pill); font: 600 1rem/1 var(--body); white-space: nowrap; cursor: pointer; transition: transform 0.2s var(--ease); }
+.btn::before { content: ""; position: absolute; inset: 0; z-index: -1; background: #FFFFFF; opacity: 0; transition: opacity 0.2s ease; }
+.btn i { font-size: 1.125rem; }
+.btn--gold { background: var(--gold); color: var(--ink); }
+.btn--gold:hover::before { opacity: 0.22; }
+.btn--ghost { border-color: var(--line-strong); color: var(--text); }
+.btn--ghost::before { background: var(--gold); }
+.btn--ghost:hover { border-color: var(--gold); }
+.btn--ghost:hover::before { opacity: 0.1; }
+.btn--sm { min-height: 44px; padding: 0 20px; font-size: 0.9375rem; }
+
+.icon-btn { display: grid; place-items: center; width: 48px; height: 48px; border: 1px solid var(--line-strong); border-radius: 50%; color: var(--text); font-size: 1.3125rem; transition: transform 0.2s var(--ease); }
+.icon-btn:hover { border-color: var(--gold); color: var(--gold); }
+.icon-plate { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--gold-soft); color: var(--gold); font-size: 1.25rem; }
+
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { position: relative; display: inline-flex; align-items: center; gap: 8px; min-height: 34px; padding: 0 14px; border: 1px solid var(--line); border-radius: var(--pill); background: rgba(255, 255, 255, 0.04); font-size: 0.875rem; font-weight: 500; }
+.chip i { color: var(--muted); font-size: 1rem; }
+.chip::after { content: ""; position: absolute; inset: -1px; border: 1px solid var(--gold); border-radius: inherit; opacity: 0; transition: opacity 0.2s ease; }
+.chip:hover::after { opacity: 1; }
+.chip:hover i { color: var(--gold); }
+
+.card { position: relative; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+.card::after { content: ""; position: absolute; inset: 0; border: 1px solid var(--gold); border-radius: calc(var(--radius) - 1px); opacity: 0; pointer-events: none; transition: opacity 0.25s ease; }
+.lift { transition: translate 0.3s var(--ease); }
+.lift:hover::after, .tl-card:hover::after { opacity: 0.6; }
+
+.site-header { position: fixed; inset: 0 0 auto; z-index: 50; height: var(--nav-h); }
+.site-header::before { content: ""; position: absolute; inset: 0; border-bottom: 1px solid var(--line); background: rgba(23, 24, 26, 0.8); -webkit-backdrop-filter: blur(14px) saturate(140%); backdrop-filter: blur(14px) saturate(140%); opacity: 0; transform-origin: top; transition: opacity 0.3s ease, transform 0.3s var(--ease); }
+.site-header.is-compact::before { opacity: 1; transform: scaleY(0.842); }
+.site-header.menu-open::before { opacity: 1; }
+.nav-inner { position: relative; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 16px; height: 100%; transition: transform 0.3s var(--ease); }
+.site-header.is-compact .nav-inner { transform: translateY(-6px); }
+.mark { justify-self: start; display: inline-flex; align-items: center; gap: 12px; min-height: 44px; font: 700 1.0625rem/1 var(--display); letter-spacing: -0.01em; }
+.mark-badge { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--gold); color: var(--ink); font-size: 0.9375rem; font-weight: 800; }
+.site-nav ul { display: flex; gap: 2px; }
+.nav-link { display: inline-flex; align-items: center; height: 40px; padding: 0 14px; border-radius: var(--pill); color: var(--muted); font-size: 0.9375rem; font-weight: 500; }
+.nav-link:hover { color: var(--text); }
+.nav-link[aria-current="true"] { color: var(--gold); }
+.nav-cta { justify-self: end; }
+.nav-cta-mobile { display: none; }
+.menu-btn { display: none; place-items: center; width: 44px; height: 44px; border: 1px solid var(--line-strong); border-radius: 50%; background: transparent; color: var(--text); font-size: 1.25rem; cursor: pointer; }
+
+.hero { position: relative; display: grid; place-items: center; min-height: min(100dvh, 980px); padding: calc(var(--nav-h) + 24px) 0 56px; overflow: clip; text-align: center; }
+.hero::before { content: ""; position: absolute; inset: 0; background-image: var(--dots); background-size: 28px 28px; -webkit-mask-image: radial-gradient(ellipse 70% 68% at 50% 44%, #000 18%, transparent 78%); mask-image: radial-gradient(ellipse 70% 68% at 50% 44%, #000 18%, transparent 78%); }
+.hero::after { content: ""; position: absolute; top: 42%; left: 50%; width: min(960px, 92vw); aspect-ratio: 1.7; background: radial-gradient(closest-side, rgba(242, 194, 48, 0.1), transparent); transform: translate(-50%, -50%); pointer-events: none; }
+.hero-inner { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; }
+.hero-photo { width: 112px; height: 112px; padding: 5px; border: 2px solid var(--gold); border-radius: 50%; }
+.hero-photo img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; }
+.status-chip { display: inline-flex; align-items: center; gap: 10px; min-height: 36px; margin-top: 22px; padding: 0 16px; border: 1px solid var(--line-strong); border-radius: var(--pill); background: rgba(255, 255, 255, 0.04); font-size: 0.875rem; font-weight: 500; }
+.status-dot { position: relative; flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--gold); }
+.hero-name { margin-top: 20px; color: var(--gold); font-size: clamp(3rem, 8vw, 6.5rem); font-weight: 800; line-height: 0.96; letter-spacing: -0.035em; text-wrap: balance; }
+.hero-headline { max-width: 20em; margin-top: 20px; font: 600 clamp(1.3125rem, 2.3vw, 2rem)/1.25 var(--display); letter-spacing: -0.015em; text-wrap: balance; }
+.hero-sub { max-width: 54ch; margin-top: 14px; color: var(--muted); font-size: 1.0625rem; text-wrap: pretty; }
+.hero-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 30px; }
+.hero-social { display: flex; gap: 12px; margin-top: 28px; }
+
+.about-grid { display: grid; grid-template-columns: 336px minmax(0, 1fr); align-items: center; gap: clamp(40px, 6vw, 88px); max-width: 1040px; margin-inline: auto; }
+.about-photo { position: relative; width: min(320px, 100% - 16px); aspect-ratio: 1; }
+.about-photo::before { content: ""; position: absolute; inset: 0; border: 2px solid var(--gold); border-radius: var(--radius-photo); transform: translate(16px, 16px); }
+.about-photo img { position: relative; width: 100%; height: 100%; border-radius: var(--radius-photo); object-fit: cover; }
+.about-copy p + p { margin-top: 16px; }
+.about-copy p { max-width: 60ch; color: var(--muted); font-size: 1.0625rem; }
+.about-copy .about-lead { color: var(--text); font-size: 1.1875rem; line-height: 1.6; }
+.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; max-width: 1040px; margin: clamp(56px, 7vw, 88px) auto 0; }
+.stat { padding: 24px; }
+.stat-figure { display: flex; align-items: baseline; gap: 8px; font-family: var(--display); }
+.stat-num { color: var(--gold); font-size: clamp(2.5rem, 4vw, 3.25rem); font-weight: 800; line-height: 1; letter-spacing: -0.03em; }
+.stat-unit { font-size: 1rem; font-weight: 600; }
+.stat-label { margin-top: 12px; color: var(--muted); font-size: 0.9375rem; line-height: 1.5; }
+
+.timeline { position: relative; max-width: 1120px; margin-inline: auto; padding: 64px 0 40px; }
+.rail, .flight { position: absolute; top: 0; bottom: 0; left: 50%; width: 48px; margin-left: -24px; pointer-events: none; }
+.flight { z-index: 2; }
+.rail-track, .rail-fill { position: absolute; top: 20px; bottom: 20px; left: 50%; width: 2px; margin-left: -1px; border-radius: 2px; }
+.rail-track { background: var(--line-strong); }
+.rail-fill { background: var(--gold); transform-origin: top; }
+.flight-path { position: absolute; inset: 20px 0; }
+.plane { position: absolute; top: -18px; left: 50%; display: grid; place-items: center; width: 36px; height: 36px; margin-left: -18px; border: 1.5px solid var(--gold); border-radius: 50%; background: var(--band); color: var(--gold); font-size: 1.125rem; }
+.plane i { transform: rotate(135deg); }
+.tl-list { display: grid; gap: 48px; }
+.tl-item { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) 96px minmax(0, 1fr); }
+.tl-dot { position: relative; z-index: 1; grid-column: 2; grid-row: 1; justify-self: center; width: 16px; height: 16px; margin-top: 30px; border: 2px solid #6B6C70; border-radius: 50%; background: var(--band); box-shadow: 0 0 0 5px var(--band); }
+.tl-dot::after { content: ""; position: absolute; inset: -2px; border-radius: 50%; background: var(--gold); }
+.tl-card { grid-column: 1; grid-row: 1; padding: 28px; }
+.tl-card::before { content: ""; position: absolute; top: 37px; right: -41px; width: 40px; height: 2px; background: var(--line-strong); }
+.tl-meta { grid-column: 3; grid-row: 1; }
+.tl-item--right .tl-card { grid-column: 3; }
+.tl-item--right .tl-card::before { right: auto; left: -41px; }
+.tl-item--right .tl-meta { grid-column: 1; text-align: right; }
+.tl-meta-inner { position: sticky; top: calc(55dvh - 38px); padding-top: 22px; }
+.tl-date { font: 700 1.5rem/1.3 var(--display); letter-spacing: -0.01em; }
+.tl-place { display: inline-flex; align-items: center; gap: 6px; margin-top: 4px; color: var(--muted); font-size: 0.9375rem; }
+.tl-head { display: flex; align-items: center; gap: 16px; }
+.tl-logo { flex: none; display: grid; place-items: center; width: 52px; height: 52px; overflow: hidden; border-radius: 50%; background: var(--gold-soft); color: var(--gold); font-size: 1.5rem; }
+.tl-logo img { width: 100%; height: 100%; object-fit: cover; }
+.tl-role { font-size: 1.375rem; font-weight: 700; }
+.tl-org { margin-top: 4px; color: var(--gold); font-size: 0.9688rem; font-weight: 600; }
+.tl-summary { margin-top: 18px; }
+.tl-points { display: grid; gap: 10px; margin-top: 18px; }
+.tl-points li { display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 10px; color: var(--muted); font-size: 0.9688rem; line-height: 1.55; }
+.tl-points i { margin-top: 4px; color: var(--gold); }
+.tl-card .chips { margin-top: 22px; }
+
+.group-label { display: flex; align-items: center; gap: 16px; max-width: 1120px; margin: 0 auto 24px; font-size: 1.125rem; font-weight: 600; letter-spacing: 0; }
+.group-label::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+.features { display: grid; gap: 32px; max-width: 1120px; margin: 0 auto clamp(56px, 7vw, 88px); }
+.feature { display: grid; grid-template-columns: 52fr 48fr; grid-template-areas: "media body" "foot foot"; overflow: hidden; }
+.feature--flip { grid-template-columns: 48fr 52fr; grid-template-areas: "body media" "foot foot"; }
+.feature-media { grid-area: media; position: relative; min-height: 400px; border-right: 1px solid var(--line); background: var(--band); }
+.feature--flip .feature-media { border-right: 0; border-left: 1px solid var(--line); }
+.feature-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: left top; }
+.feature-body { grid-area: body; position: relative; padding: clamp(28px, 3.4vw, 44px); }
+.feature-foot { grid-area: foot; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 24px; padding: 18px clamp(28px, 3.4vw, 44px); border-top: 1px solid var(--line); }
+.feature-foot .plinks { margin: 0; padding: 0; }
+.feature-body > :not(.num), .pcard-body > :not(.num) { position: relative; z-index: 1; }
+.num { position: absolute; top: 18px; right: 28px; color: var(--surface); font: 800 clamp(5.5rem, 9vw, 8rem)/1 var(--display); letter-spacing: -0.04em; -webkit-text-stroke: 3px var(--gold); paint-order: stroke fill; user-select: none; pointer-events: none; }
+.ptype { color: var(--gold); font-size: 0.9375rem; font-weight: 600; }
+.ptitle { margin-top: 6px; font-size: clamp(1.875rem, 3vw, 2.5rem); font-weight: 700; }
+.pfacts { display: grid; gap: 16px; margin-top: 26px; }
+.pfacts dt { font-size: 0.9375rem; font-weight: 600; }
+.pfacts dd { margin-top: 4px; color: var(--muted); font-size: 0.9688rem; line-height: 1.6; }
+.plinks { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 24px; }
+.pgrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; max-width: 1120px; margin-inline: auto; }
+.pcard { display: flex; flex-direction: column; height: 100%; overflow: hidden; }
+.pcard-media { aspect-ratio: 2.1; border-bottom: 1px solid var(--line); background: var(--band); }
+.pcard-media img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.pcard-media--stat { display: flex; align-items: center; justify-content: center; gap: clamp(16px, 3vw, 28px); background-image: var(--dots); background-size: 24px 24px; }
+.star-num { color: var(--gold); font: 800 clamp(3.5rem, 7vw, 5.5rem)/1 var(--display); letter-spacing: -0.04em; }
+.star-meta { display: grid; gap: 6px; color: var(--text); font-size: 0.9688rem; font-weight: 500; }
+.star-meta li { display: flex; align-items: center; gap: 8px; }
+.star-meta i { color: var(--gold); font-size: 1.125rem; }
+.pcard-body { position: relative; flex: 1; display: flex; flex-direction: column; padding: 24px; }
+.pcard .num { top: 14px; right: 20px; font-size: 3.5rem; -webkit-text-stroke-width: 2.5px; }
+.pname { margin-top: 4px; padding-right: 84px; font-size: 1.375rem; font-weight: 700; }
+.pcard .ptype { padding-right: 84px; }
+.pdesc { margin-top: 10px; color: var(--muted); font-size: 0.9688rem; }
+.pcard .chips { margin-top: 16px; }
+
+.skills-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.skill-panel { height: 100%; padding: 26px; }
+.skill-head { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
+.skill-head h3 { font-size: 1.25rem; font-weight: 700; }
+
+.edu { display: grid; grid-template-columns: 1.25fr 1fr; max-width: 1040px; margin-inline: auto; overflow: hidden; }
+.edu-main { display: flex; align-items: center; gap: 28px; padding: clamp(28px, 4vw, 44px); }
+.logo-plate { flex: none; display: grid; place-items: center; width: 112px; height: 112px; padding: 12px; border-radius: 50%; background: #FFFFFF; }
+.logo-plate img { width: 100%; height: 100%; object-fit: contain; }
+.edu-main h3 { font-size: clamp(1.375rem, 2.2vw, 1.75rem); font-weight: 700; text-wrap: balance; }
+.edu-degree { margin-top: 8px; color: var(--muted); }
+.edu-main .chips { margin-top: 18px; }
+.edu-certs { padding: clamp(28px, 4vw, 44px); border-left: 1px solid var(--line); background: rgba(0, 0, 0, 0.14); }
+.edu-certs h3 { font-size: 1.125rem; font-weight: 600; letter-spacing: 0; }
+.cert-list { display: grid; gap: 14px; margin-top: 18px; }
+.cert-list li { display: flex; align-items: center; gap: 14px; font-weight: 500; line-height: 1.4; }
+
+.contact-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); align-items: start; gap: clamp(40px, 6vw, 88px); max-width: 1120px; }
+.contact-text { max-width: 44ch; color: var(--muted); font-size: 1.0625rem; }
+.contact-list { display: grid; gap: 4px; margin-top: 28px; }
+.contact-list a { display: flex; align-items: center; gap: 16px; min-height: 60px; padding: 8px 0; }
+.contact-item { flex: 1; display: grid; min-width: 0; line-height: 1.35; }
+.contact-label { color: var(--muted); font-size: 0.8125rem; }
+.contact-value { font-weight: 500; overflow-wrap: anywhere; }
+.contact-arrow { color: var(--muted); font-size: 1.125rem; transition: transform 0.2s var(--ease); }
+.contact-list a:hover .contact-value, .contact-list a:hover .contact-arrow { color: var(--gold); }
+.form { padding: clamp(24px, 3.4vw, 36px); }
+.form-title { margin-bottom: 22px; font-size: 1.375rem; font-weight: 700; }
+.field { display: grid; gap: 8px; }
+.field + .field { margin-top: 10px; }
+.field label { font-size: 0.9375rem; font-weight: 600; }
+.field input, .field textarea { width: 100%; min-height: 52px; padding: 13px 16px; border: 1px solid var(--line-strong); border-radius: var(--radius); background: var(--page); color: var(--text); font: inherit; }
+.field textarea { min-height: 148px; resize: vertical; }
+.field input:focus-visible, .field textarea:focus-visible { border-color: var(--gold); outline-offset: 2px; }
+.field [aria-invalid="true"] { border-color: var(--error); }
+.field-error { min-height: 1.375rem; color: var(--error); font-size: 0.875rem; line-height: 1.375rem; }
+.form-submit { width: 100%; margin-top: 12px; }
+.form-status { margin-top: 16px; padding: 12px 16px; border-radius: var(--radius); background: var(--gold-soft); font-size: 0.9375rem; }
+
+.site-footer { padding: 48px 0 40px; border-top: 1px solid var(--line); text-align: center; }
+.footer-social { display: flex; justify-content: center; gap: 12px; }
+.footer-line { margin-top: 20px; color: var(--muted); font-size: 0.9375rem; }
+
+@keyframes rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+@keyframes ping { from { opacity: 0.6; transform: scale(1); } to { opacity: 0; transform: scale(3.2); } }
+@keyframes rail-fill { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+@keyframes flight { from { transform: translateY(0); } to { transform: translateY(100%); } }
+@keyframes dot-on { from { opacity: 0; } to { opacity: 1; } }
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-inner > * { animation: rise 0.7s var(--ease) both; animation-delay: calc(var(--i, 0) * 70ms); }
+  .status-dot::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: var(--gold); animation: ping 2.4s ease-out infinite; }
+  .js .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.55s ease var(--d, 0ms), transform 0.55s var(--ease) var(--d, 0ms), translate 0.3s var(--ease); }
+  .js .reveal.is-in { opacity: 1; transform: none; }
+  .lift:hover { translate: 0 -4px; }
+  .btn:hover { transform: translateY(-2px); }
+  .btn:active { transform: scale(0.97); }
+  .icon-btn:hover { transform: translateY(-3px); }
+  .icon-btn:active { transform: scale(0.94); }
+  .contact-list a:hover .contact-arrow { transform: translate(3px, -3px); }
+  @supports (animation-timeline: view()) {
+    .flight { overflow: clip; }
+    .rail-fill, .flight-path, .tl-dot::after { animation-timing-function: linear; animation-fill-mode: both; animation-timeline: view(55% 45%); animation-range: cover 0% cover 100%; }
+    .rail-fill { animation-name: rail-fill; }
+    .flight-path { animation-name: flight; }
+    .tl-dot::after { animation-name: dot-on; }
+  }
+}
+
+@media (max-width: 959px) {
+  .mark-name { display: none; }
+  .nav-inner { grid-template-columns: auto 1fr auto; }
+  .site-nav { justify-self: center; }
+  .site-nav ul { gap: 0; }
+  .nav-link { padding: 0 9px; }
+  .nav-cta i { display: none; }
+  .skills-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 899px) {
+  .about-grid { grid-template-columns: 260px minmax(0, 1fr); }
+  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .timeline { padding: 56px 0 24px; }
+  .rail, .flight { left: 0; width: 36px; margin-left: 0; }
+  .plane { top: -15px; width: 30px; height: 30px; margin-left: -15px; font-size: 0.9375rem; }
+  .tl-list { gap: 40px; }
+  .tl-item { display: block; padding-left: 52px; }
+  .tl-dot { position: absolute; top: 4px; left: 10px; margin: 0; }
+  .tl-item .tl-meta { margin-bottom: 14px; text-align: left; }
+  .tl-meta-inner { position: static; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 14px; padding: 0; }
+  .tl-date { font-size: 1.125rem; }
+  .tl-place { margin-top: 0; }
+  .tl-card { padding: 22px; }
+  .tl-card::before { display: none; }
+  .feature, .feature--flip { grid-template-columns: minmax(0, 1fr); grid-template-areas: "media" "body" "foot"; }
+  .feature-media, .feature--flip .feature-media { min-height: 0; aspect-ratio: 16 / 10; border: 0; border-bottom: 1px solid var(--line); }
+  .edu, .contact-grid { grid-template-columns: minmax(0, 1fr); }
+  .edu-certs { border-top: 1px solid var(--line); border-left: 0; }
+}
+
+@media (max-width: 767px) {
+  :root { --nav-h: 64px; }
+  .nav-inner { display: flex; justify-content: space-between; }
+  .site-header.is-compact::before, .site-header.is-compact .nav-inner { transform: none; }
+  .mark-name { display: inline; }
+  .menu-btn { display: grid; }
+  .nav-cta { display: none; }
+  .site-nav { position: absolute; top: calc(100% + 6px); right: 0; left: 0; padding: 10px; border: 1px solid var(--line-strong); border-radius: var(--radius); background: var(--surface); opacity: 0; visibility: hidden; transform: translateY(-8px); transition: opacity 0.2s ease, transform 0.2s var(--ease), visibility 0s linear 0.2s; }
+  .site-nav.is-open { opacity: 1; visibility: visible; transform: none; transition-delay: 0s; }
+  .site-nav ul { flex-direction: column; gap: 0; }
+  .nav-link { display: flex; height: 48px; padding: 0 14px; font-size: 1rem; }
+  .nav-cta-mobile { display: flex; margin-top: 8px; }
+  .hero { padding: calc(var(--nav-h) + 16px) 0 40px; }
+  .hero-photo { width: 96px; height: 96px; }
+  .status-chip { margin-top: 18px; padding: 0 14px; font-size: 0.8125rem; }
+  .hero-name { margin-top: 16px; }
+  .hero-headline { margin-top: 16px; }
+  .hero-actions { gap: 8px; margin-top: 24px; }
+  .hero-actions .btn { gap: 8px; padding: 0 14px; font-size: 0.9375rem; }
+  .hero-social { margin-top: 22px; }
+  .about-grid { grid-template-columns: minmax(0, 1fr); gap: 48px; }
+  .about-photo { width: 240px; justify-self: center; }
+  .stats, .pgrid, .skills-grid { grid-template-columns: minmax(0, 1fr); }
+  .stat { padding: 20px; }
+  .num { right: 20px; }
+  .edu-main { flex-direction: column; align-items: flex-start; gap: 20px; }
+  .logo-plate { width: 88px; height: 88px; padding: 10px; }
+}
+</style>
 </head>
-
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="top-sentinel" aria-hidden="true"></div>
 
-    <header id="body-header" class="h-[40vh] md:h-[65vh]">
-        <nav>
-            <ul class="horizontal-list text-center nav-menu">
-                <li>
-                    <a href="#"> Home </a>
-                </li>
-                <li>
-                    <a href="#about" class="md:flex hidden"> About </a>
-                </li>
-                <li>
-                    <a href="#skills-container"> Skills </a>
-                </li>
-                <li>
-                    <a href="#experience" class="md:flex hidden">Experience</a>
-                </li>
-                <li>
-                    <a href="#education">Education</a>
-                </li>
-                <li>
-                    <a href="#projects">Projects</a>
-                </li>
-                <li>
-                    <a href="#contact">Contact</a>
-                </li>
-            </ul>
+<header class="site-header">
+  <div class="nav-inner container">
+    <a class="mark" href="#top" aria-label="Shubhanshu Rao, back to top">
+      <span class="mark-badge" aria-hidden="true">SR</span>
+      <span class="mark-name">Shubhanshu Rao</span>
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu">
+      <i class="ph ph-list" aria-hidden="true"></i>
+    </button>
+    <nav class="site-nav" id="site-menu" aria-label="Main">
+      <ul>
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#experience">Experience</a></li>
+        <li><a class="nav-link" href="#projects">Projects</a></li>
+        <li><a class="nav-link" href="#skills">Skills</a></li>
+        <li><a class="nav-link" href="#education">Education</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+      <a class="btn btn--gold nav-cta-mobile" href="mailto:shubhanshurao7037@gmail.com"><i class="ph ph-envelope-simple" aria-hidden="true"></i>Email me</a>
+    </nav>
+    <a class="btn btn--gold btn--sm nav-cta" href="mailto:shubhanshurao7037@gmail.com"><i class="ph ph-envelope-simple" aria-hidden="true"></i>Email me</a>
+  </div>
+</header>
 
-        </nav>
+<main id="main" tabindex="-1">
+  <section class="hero" id="top">
+    <div class="hero-inner container">
+      <div class="hero-photo" style="--i:0"><img src="assets/photo.jpg" alt="Portrait of Shubhanshu Rao" width="892" height="892"></div>
+      <p class="status-chip" style="--i:1"><span class="status-dot" aria-hidden="true"></span>Open to full stack, mobile and backend roles</p>
+      <h1 class="hero-name" style="--i:2">Shubhanshu Rao</h1>
+      <p class="hero-headline" style="--i:3">I build web apps, mobile apps and the backends behind them.</p>
+      <p class="hero-sub" style="--i:4">Software Engineer at Zarle Infotech in Noida. I work mostly with Next.js, React Native, Node.js and Firebase.</p>
+      <div class="hero-actions" style="--i:5">
+        <a class="btn btn--gold" href="#projects">See my work<i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+        <a class="btn btn--ghost" href="https://drive.google.com/file/d/1PYij2RhhEBIo5z1PYBRwD27rwZEH-cn0/view?usp=sharing" target="_blank" rel="noopener"><i class="ph ph-download-simple" aria-hidden="true"></i>Download resume</a>
+      </div>
+      <ul class="hero-social" style="--i:6">
+        <li><a class="icon-btn" href="https://github.com/shubhanshurav" target="_blank" rel="noopener" aria-label="GitHub"><i class="ph ph-github-logo" aria-hidden="true"></i></a></li>
+        <li><a class="icon-btn" href="https://www.linkedin.com/in/shubhanshurao/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="ph ph-linkedin-logo" aria-hidden="true"></i></a></li>
+        <li><a class="icon-btn" href="https://twitter.com/shubhanshu_rao" target="_blank" rel="noopener" aria-label="X"><i class="ph ph-x-logo" aria-hidden="true"></i></a></li>
+        <li><a class="icon-btn" href="mailto:shubhanshurao7037@gmail.com" aria-label="Email"><i class="ph ph-envelope-simple" aria-hidden="true"></i></a></li>
+      </ul>
+    </div>
+  </section>
 
-        <div id="name-social-container">
-            <div class="text-center">
-                <h1 id="my-name">Shubhanshu Rao</h1>
-            </div>
-            <div>
-                <ul class="horizontal-list text-center social-icons">
-                    <li>
-                        <a href="https://www.linkedin.com/in/shubhanshu-rao-052320208/" target="_blank">
-                            <i class="fab fa-linkedin-in"></i>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://github.com/shubhanshurav" target="_blank">
-                            <i class="fa-brands fa-github"></i>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://www.youtube.com/channel/UC0vX0VP2n8l0SbmCvrgWZRg" target="_blank">
-                            <i class="fa-brands fa-youtube"></i>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://www.facebook.com/shubhanshu.ravgautam/" target="_blank">
-                            <i class="fa-brands fa-facebook"></i>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://www.instagram.com/shubhanshu__rao/" target="_blank">
-                            <i class="fa-brands fa-instagram"></i>
-                        </a>
-                    </li>
-                </ul>
-
-            </div>
+  <section class="section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-photo reveal"><img src="assets/photo.jpg" alt="Shubhanshu Rao in a red shirt with a blue backpack" width="892" height="892" loading="lazy"></div>
+        <div class="about-copy reveal" style="--d:100ms">
+          <header class="sec-head sec-head--left"><h2 class="sec-title"><i class="ph-fill ph-user" aria-hidden="true"></i>About me</h2></header>
+          <p class="about-lead">I'm Shubhanshu, a software engineer based in Noida. For close to two years at Zarle Infotech I have been building client products from start to finish: the Next.js website, the React Native app, the admin panel and the Node.js or Firebase backend they all talk to.</p>
+          <p>Most of my time goes into the parts people use first, like login, checkout and dashboards, and the parts they never see, like APIs, slow queries and deploy pipelines. I enjoy both.</p>
+          <p>Outside work I maintain a set of DSA and interview prep notes on GitHub. It has crossed 350 stars and 80 forks.</p>
         </div>
-    </header>
+      </div>
+      <ul class="stats">
+        <li class="stat card lift reveal">
+          <p class="stat-figure"><span class="stat-unit">Close to</span><span class="stat-num">2</span><span class="stat-unit">years</span></p>
+          <p class="stat-label">building client products at Zarle Infotech</p>
+        </li>
+        <li class="stat card lift reveal" style="--d:70ms">
+          <p class="stat-figure"><span class="stat-num">350+</span></p>
+          <p class="stat-label">GitHub stars on my interview prep notes</p>
+        </li>
+        <li class="stat card lift reveal" style="--d:140ms">
+          <p class="stat-figure"><span class="stat-num">8.5k+</span></p>
+          <p class="stat-label">followers on LinkedIn</p>
+        </li>
+        <li class="stat card lift reveal" style="--d:210ms">
+          <p class="stat-figure"><span class="stat-num">4</span><span class="stat-unit">surfaces</span></p>
+          <p class="stat-label">shipped for Revibe: web, iOS, Android and admin</p>
+        </li>
+      </ul>
+    </div>
+  </section>
 
-    <main>
-        <section id="about">
-            <div id="my-image">
-                <img src="img/pic.jpg">
+  <section class="section section--band" id="experience">
+    <div class="container">
+      <header class="sec-head reveal"><h2 class="sec-title"><i class="ph-fill ph-briefcase" aria-hidden="true"></i>Work experience</h2></header>
+      <div class="timeline">
+        <div class="rail" aria-hidden="true"><span class="rail-track"></span><span class="rail-fill"></span></div>
+        <div class="flight" aria-hidden="true"><span class="flight-path"><span class="plane"><i class="ph-fill ph-airplane-tilt"></i></span></span></div>
+        <ol class="tl-list">
+          <li class="tl-item reveal">
+            <span class="tl-dot" aria-hidden="true"></span>
+            <div class="tl-meta">
+              <div class="tl-meta-inner">
+                <p class="tl-date">Jan 2025 to Present</p>
+                <p class="tl-place"><i class="ph ph-map-pin" aria-hidden="true"></i>Noida, on site</p>
+              </div>
             </div>
-
-            <div id="about-para" class="w-[85%] md:w-[60%] ">
-                <p>
-                    Hello! I'm <i class="text-highlight ">Shubhanshu Rao</i>, a passionate and dedicated individual currently pursuing Bachelor of Engineering in Computer Science and Engineering from the Institute of Engineering and Technology, Agra. With a <i class="text-highlight ">strong foundation in MERN stack development, including expertise in React.js for frontend and Node.js for backend </i>, I also excel in crafting elegant user interfaces with Tailwind CSS. 
-                </p>
-                <br>
-                <p>
-                    My proficiency extends to version control with Git & GitHub, alongside solid skills in HTML, CSS, JavaScript, and C++. Eager to embark on a rewarding career journey.I'm actively seeking <i class="text-highlight ">opportunities in frontend, backend, fullstack, and React development roles</i>, where I can leverage my skills to create impactful and innovative solutions.
-                </p>
+            <article class="tl-card card">
+              <div class="tl-head">
+                <span class="tl-logo" aria-hidden="true"><i class="ph ph-buildings"></i></span>
+                <div>
+                  <h3 class="tl-role">Software Engineer</h3>
+                  <p class="tl-org">Zarle Infotech Pvt Ltd</p>
+                </div>
+              </div>
+              <p class="tl-summary">I build and maintain web apps, mobile apps, admin panels and CRM systems for client projects, working with project managers and designers from the first requirement call to release.</p>
+              <ul class="tl-points">
+                <li><i class="ph ph-check" aria-hidden="true"></i><span>Build responsive web apps and admin panels with Next.js, React, TypeScript and Tailwind CSS.</span></li>
+                <li><i class="ph ph-check" aria-hidden="true"></i><span>Write REST APIs in Node.js and Express with validation, login and role based access, on Firestore and MongoDB.</span></li>
+                <li><i class="ph ph-check" aria-hidden="true"></i><span>Build React Native screens for iOS and Android that use the same APIs as the web apps.</span></li>
+                <li><i class="ph ph-check" aria-hidden="true"></i><span>Integrate Razorpay payments, MSG91 OTP login and BunnyCDN file storage.</span></li>
+                <li><i class="ph ph-check" aria-hidden="true"></i><span>Handle SEO on Next.js sites: dynamic metadata, Open Graph tags, sitemaps and Google Analytics.</span></li>
+                <li><i class="ph ph-check" aria-hidden="true"></i><span>Set up build and deploy workflows with GitHub Actions, Docker, Terraform and AWS, and speed up slow pages with caching and fewer database reads.</span></li>
+              </ul>
+              <ul class="chips" aria-label="Main tools">
+                <li class="chip"><i class="devicon-nextjs-plain" aria-hidden="true"></i>Next.js</li>
+                <li class="chip"><i class="devicon-react-original" aria-hidden="true"></i>React Native</li>
+                <li class="chip"><i class="devicon-nodejs-plain" aria-hidden="true"></i>Node.js</li>
+                <li class="chip"><i class="devicon-typescript-plain" aria-hidden="true"></i>TypeScript</li>
+                <li class="chip"><i class="devicon-firebase-plain" aria-hidden="true"></i>Firebase</li>
+              </ul>
+            </article>
+          </li>
+          <li class="tl-item tl-item--right reveal">
+            <span class="tl-dot" aria-hidden="true"></span>
+            <div class="tl-meta">
+              <div class="tl-meta-inner">
+                <p class="tl-date">Oct 2023 to Nov 2023</p>
+                <p class="tl-place"><i class="ph ph-map-pin" aria-hidden="true"></i>Remote</p>
+              </div>
             </div>
-        </section>
-
-        <section id="experience">
-
-            <h1 class="section-heading mb75px">
-                <span>
-                    <i class="fas fa-briefcase"></i>
-                </span>
-                <span class="border-b-4 border-white pb-3"> Work Experience </span>
-            </h1>
-
-            <div class="timeline">
-
-                <div class="timeline-box min-h-[50px] md:min-h-[150] ">
-                    <div class="timeline-container">
-                        <div class="timeline-logo">
-                            <img src="img/gssoc.png" class="rounded-full">
-                        </div>
-                        <h3 class="experience-designation font-semibold m0 m-blue">Open Source Contributer</h3>
-                        <h4 class="experience-company-name"> GSSOC - 2023 </h4>
-                        <h5 class="experience-duration m0 pt-1"> 05/2023 - 08/2023</h5>
-
-                        <p class="experience-description text-align-justify py-3"> 
-                            - Contributed to various open source Projects on Github. 
-                        </p>
-                        <p class="experience-description text-align-justify"> 
-                            - Acquired expertise in version control and software development with Git and Github.    
-                        </p>
-                    </div>
+            <article class="tl-card card">
+              <div class="tl-head">
+                <span class="tl-logo" aria-hidden="true"><i class="ph ph-git-pull-request"></i></span>
+                <div>
+                  <h3 class="tl-role">Open Source Contributor</h3>
+                  <p class="tl-org">Hacktoberfest</p>
                 </div>
-
-                <div class="timeline-box right ">
-                    <div class="timeline-container">
-                        <div class="timeline-logo">
-                            <img src="img/hacktoberfest.svg" class="rounded-full">
-                        </div>
-                        <h3 class="experience-designation font-semibold m0 m-blue">Open Source Contributer</h3>
-                        <h4 class="experience-company-name"> Hacktoberfest - 2023</h4>
-                        <h5 class="experience-duration m0 pt-1"> 10/2023 - 11/2023 </h5>
-                        <p class="experience-description text-align-justify py-3"> 
-                            - Contributed to various open source Projects on Github. 
-                        </p>
-                        <p class="experience-description text-align-justify"> 
-                            - Acquired expertise in version control and software development with Git and Github.    
-                        </p>
-                    </div>
-                </div>
-
-                <div class="timeline-box left ">
-                    <div class="timeline-container">
-                        <div class="timeline-logo">
-                            <img src="img/tsf.jpeg" class="rounded-full ">
-                        </div>
-                        <h3 class="experience-designation font-semibold m0 m-blue"> Web Development Intern </h3>
-                        <h4 class="experience-company-name"> The Sparks Foundation </h4>
-                        <h5 class="experience-duration m0 pt-1"> 05/2023 - 06/2023 </h5>
-
-                        <p class="experience-description text-align-justify py-3"> 
-                            - Developed a Basic Banking System for The Sparks Foundation using HTML, CSS, and JavaScript. 
-                        </p>
-                        <p class="experience-description text-align-justify"> 
-                            - Successfully completed the project remotely, demonstrating effective remote work capabilities.
-                        </p>
-                    </div>
-                </div>
-
-                <div id="timeline-divider">
-                    <div class="timeline-traveller">
-                        <div>
-                            <i class="fas fa-plane "></i>
-                        </div>
-                    </div>
-                </div>
-
+              </div>
+              <p class="tl-summary">Contributed fixes and small features to open source projects on GitHub.</p>
+            </article>
+          </li>
+          <li class="tl-item reveal">
+            <span class="tl-dot" aria-hidden="true"></span>
+            <div class="tl-meta">
+              <div class="tl-meta-inner">
+                <p class="tl-date">May 2023 to Aug 2023</p>
+                <p class="tl-place"><i class="ph ph-map-pin" aria-hidden="true"></i>Remote</p>
+              </div>
             </div>
-
-        </section>
-
-        <section id="education">
-
-            <h1 class="section-heading mb75px">
-                <span>
-                    <i class="fas fa-graduation-cap"></i>
-                </span>
-                <span class="border-b-4 border-white pb-3"> Education </span>
-            </h1>
-
-            <div class="timeline">
-
-                <div class="timeline-box left ">
-                    <div class="timeline-container">
-                        <div class="timeline-logo">
-                            <img src="img/Dbrau.png" class="bg-white rounded-full w-[82%] md:w-[90%]">
-                        </div>
-                        <h3 class="experience-designation font-semibold m0 m-blue"> Bachelor Of Engineering(B.E)</h3>
-                        <h4 class="experience-company-name"> Institute Of Engineering & Techno<br>-logy, Khandari Campus,
-                            Agra</h4>
-                        <h5 class="experience-duration m0"> 07/2020 - 06/2024 </h5>
-
-                        <!-- <p class="experience-description text-align-justify"> Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. </p> -->
-                    </div>
+            <article class="tl-card card">
+              <div class="tl-head">
+                <span class="tl-logo"><img src="assets/gssoc.png" alt="GirlScript Summer of Code logo" width="736" height="764" loading="lazy"></span>
+                <div>
+                  <h3 class="tl-role">Open Source Contributor</h3>
+                  <p class="tl-org">GirlScript Summer of Code</p>
                 </div>
+              </div>
+              <p class="tl-summary">Worked on issues across open source repositories and got comfortable with Git and pull requests.</p>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
 
-                <div class="timeline-box right ">
-                    <div class="timeline-container">
-                        <div class="timeline-logo ">
-                            <img src="img/logo1.jpg" class="bg-white rounded-full w-[82%] md:w-[85%]">
-                        </div>
-                        <h3 class="experience-designation font-semibold m0 m-blue"> Intermediate </h3>
-                        <h4 class="experience-company-name ">S R K I C Katra, Phaphund, Auraiya</h4>
-                        <h5 class="experience-duration m0"> 07/2018 - 06/2020 </h5>
+  <section class="section" id="projects">
+    <div class="container">
+      <header class="sec-head reveal"><h2 class="sec-title"><i class="ph-fill ph-folder" aria-hidden="true"></i>Projects</h2></header>
 
-                        <!-- <p class="experience-description text-align-justify"> Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. </p> -->
-                    </div>
-                </div>
-
-                <div class="timeline-box left ">
-                    <div class="timeline-container">
-                        <div class="timeline-logo">
-                            <img src="img/logo1.jpg" class="bg-white rounded-full w-[82%] md:w-[85%]">
-                        </div>
-                        <h3 class="experience-designation font-semibold m0 m-blue"> High School </h3>
-                        <h4 class="experience-company-name "> Pt. Deen Dayal Upadhyaya I C Singlamau, Auraiya </h4>
-                        <h5 class="experience-duration m0"> 07/2016 - 06/2018 </h5>
-
-                        <!-- <p class="experience-description text-align-justify"> Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. </p> -->
-                    </div>
-                </div>
-
-                <div id="timeline-divider">
-                    <div class="timeline-traveller">
-                        <div>
-                            <i class="fas fa-car-side"></i>
-                        </div>
-                    </div>
-                </div>
-
+      <h3 class="group-label reveal">Professional work</h3>
+      <ul class="features">
+        <li class="reveal">
+          <article class="feature card lift">
+            <div class="feature-media"><img src="assets/revibe.jpg" alt="Revibe website listing events by city" width="1440" height="900" loading="lazy"></div>
+            <div class="feature-body">
+              <span class="num" aria-hidden="true">01</span>
+              <p class="ptype">Event ticketing platform</p>
+              <h4 class="ptitle">Revibe</h4>
+              <dl class="pfacts">
+                <div><dt>What it is</dt><dd>Event ticketing on four surfaces: a website, an iOS app, an Android app and an admin panel. Organizers create and run events. People find one, pay through Razorpay and get a QR ticket that is scanned at entry.</dd></div>
+                <div><dt>My part</dt><dd>I worked mainly on the website: phone OTP login, onboarding, profiles, parts of the booking flow and the QR ticket created after payment. I also made smaller changes in the React Native app and the admin panel.</dd></div>
+              </dl>
             </div>
-
-        </section>
-
-        <!-- project section -->
-        <section id="projects">
-            <div class="project-section">
-                <!-- <h2 class="page-header">Projects</h2> -->
-                <h1 class="section-heading mb-[15px] md:mb-[75px] text-center">
-                    <span>
-                        <i class="fas fa-graduation-cap"></i>
-                    </span>
-                    <span class="border-b-4 border-white pb-3 text-[25px] md:text-[40px]"> Projects </span>
-                </h1>
-
-                <div class="project-container px-4">
-                    <div class="project-card w-[100%] md:w-[90%] h-[350px] md:h-[400px] m-auto shadow-2xl" id="project1">
-                        <div class="project-number project-number-right text-[100px] md:text-[200px]">01</div>
-                        <div class="project-content project-content-left relative">
-                            <div class="project-skills-container gap-[6px] md:gap-[10px]">
-                                <img loading='lazy' src="./img/stack/HTML.png" alt="" class="project-skills">
-                                <img loading='lazy' src="./img/stack/CSS.png" alt="" class="project-skills">
-                                <img loading='lazy' src="./img/stack/Javascript.svg" alt="" class="project-skills">
-                                <img loading='lazy' src="./img/stack/Express.png" alt="" class="project-skills">
-                                <img loading='lazy' src="./img/stack/NextJsCircle.png" alt="" class="project-skills">
-                                <img loading='lazy' src="./img/stack/Tailwind.png" alt="" class="project-skills">
-                                <img loading='lazy' src="./img/stack/NodeJs.svg" alt="" class="project-skills">
-                                <img loading='lazy' src="./img/stack/MongoDB.svg" alt="" class="project-skills">
-                                <img loading='lazy' src="./img/stack/Redux.svg" alt="" class="project-skills">
-                                <img loading='lazy' src="./img/stack/Vercel.svg" alt="" class="project-skills">
-                            </div>
-                            <h2 class="project-heading text-[35px] md:text-[50px] leading-[3rem]">TecLearn</h2>
-                            <div class="project-sub-heading w-[90%] md:w-[70%]">
-                                Empowering learners worldwide with an innovative and interactive educational platform.
-                            </div>
-                            <div class="btn-grp">
-
-                                <a href="https://github.com/shubhanshurav">
-                                    <i title="GitHubLink" class="fa-brands fa-github icon"></i>
-                                </a>
-                                <a href="">
-                                    <i title="Live Link" class="fa-brands fa-link icon"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="project-card w-[100%] md:w-[90%] h-[350px] md:h-[400px] m-auto" id="project2">
-                        <div class="project-number project-number-right text-[100px] md:text-[200px]">02</div>
-                        <div class="project-content project-content-left relative">
-                            <div class="project-skills-container">
-                                <img loading='lazy' src="./img/stack/HTML.png" alt="" class="project-skills">
-                                <img loading='lazy' src="./img/stack/CSS.png" alt="" class="project-skills">
-                                <img loading='lazy' src="./img/stack/Javascript.svg" alt="" class="project-skills">
-                                <!-- <img loading='lazy' src="./img/stack/Express.png" alt="" class="project-skills"> -->
-                                <!-- <img loading='lazy' src="./img/stack/NextJsCircle.png" alt="" class="project-skills"> -->
-                                <img loading='lazy' src="./img/stack/Tailwind.png" alt="" class="project-skills">
-                                <img loading='lazy' src="./img/stack/NodeJs.svg" alt="" class="project-skills">
-                                <!-- <img loading='lazy' src="./img/stack/MongoDB.svg" alt="" class="project-skills"> -->
-                                <img loading='lazy' src="./img/stack/Redux.svg" alt="" class="project-skills">
-                                <img loading='lazy' src="./img/stack/Vercel.svg" alt="" class="project-skills">
-                            </div>
-                            <h2 class="project-heading text-[35px] md:text-[50px] leading-[3rem]">NetflixGPT</h2>
-                            <div class="project-sub-heading w-[90%] md:w-[70%]">
-                                In this we have use TMDB Api for movies and OpenAI GPT-3.5 for Movies recommondation
-                                system.
-                                you can search movies according to your choice by using GPT search button,
-                            </div>
-                            <div class="btn-grp">
-
-                                <a href="https://github.com/shubhanshurav">
-                                    <i title="GitHubLink" class="fa-brands fa-github icon"></i>
-                                </a>
-                                <a href="">
-                                    <i title="Live Link" class="fa-brands fa-link icon"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="project-card w-[100%] md:w-[90%] h-[350px] md:h-[400px] m-auto" id="project3">
-                        <div class="project-number project-number-right text-[100px] md:text-[200px]">03</div>
-                        <div class="project-content project-content-left relative">
-                            <div class="project-skills-container">
-                                <img loading='lazy' src="./img/stack/HTML.png" alt="" class="project-skills">
-                                <img loading='lazy' src="./img/stack/CSS.png" alt="" class="project-skills">
-                                <img loading='lazy' src="./img/stack/Javascript.svg" alt="" class="project-skills">
-                                <!-- <img loading='lazy' src="./img/stack/Express.png" alt="" class="project-skills"> -->
-                                <!-- <img loading='lazy' src="./img/stack/NextJsCircle.png" alt="" class="project-skills"> -->
-                                <img loading='lazy' src="./img/stack/Tailwind.png" alt="" class="project-skills">
-                                <img loading='lazy' src="./img/stack/NodeJs.svg" alt="" class="project-skills">
-                                <!-- <img loading='lazy' src="./img/stack/MongoDB.svg" alt="" class="project-skills"> -->
-                                <img loading='lazy' src="./img/stack/Redux.svg" alt="" class="project-skills">
-                                <img loading='lazy' src="./img/stack/Vercel.svg" alt="" class="project-skills">
-                            </div>
-                            <h2 class="project-heading text-[35px] md:text-[50px] leading-[3rem]">Youtube Clone</h2>
-                            <div class="project-sub-heading w-[90%] md:w-[70%]">
-                                Revolutionizing the online video experience, our YouTube clone offers seamless content
-                                discovery, engaging features, and a user-friendly platform for creators and viewers
-                                alike.
-                            </div>
-                            <div class="btn-grp">
-
-                                <a href="https://github.com/shubhanshurav/my-youtube">
-                                    <i title="GitHubLink" class="fa-brands fa-github icon"></i>
-                                </a>
-                                <a href="https://shubhanshu-youtube.vercel.app/">
-                                    <i title="Live Link" class="fa-brands fa-link icon"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="project-card w-[100%] md:w-[90%] h-[350px] md:h-[400px] m-auto" id="project4">
-                        <div class="project-number  project-number-right text-[100px] md:text-[200px]">04</div>
-                        <div class="project-content project-content-left relative">
-                            <div class="project-skills-container">
-                                <img loading='lazy' src="./img/stack/HTML.png" alt="" class="project-skills">
-                                <img loading='lazy' src="./img/stack/CSS.png" alt="" class="project-skills">
-                                <img loading='lazy' src="./img/stack/Javascript.svg" alt="" class="project-skills">
-                                <!-- <img loading='lazy' src="./img/stack/Express.png" alt="" class="project-skills"> -->
-                                <!-- <img loading='lazy' src="./img/stack/NextJsCircle.png" alt="" class="project-skills"> -->
-                                <img loading='lazy' src="./img/stack/Tailwind.png" alt="" class="project-skills">
-                                <img loading='lazy' src="./img/stack/NodeJs.svg" alt="" class="project-skills">
-                                <img loading='lazy' src="./img/stack/MongoDB.svg" alt="" class="project-skills">
-                                <img loading='lazy' src="./img/stack/Redux.svg" alt="" class="project-skills">
-                                <img loading='lazy' src="./img/stack/Vercel.svg" alt="" class="project-skills">
-                            </div>
-                            <h2 class="project-heading text-[30px] md:text-[50px] leading-[3rem]">E-Commerce Website
-                            </h2>
-                            <div class="project-sub-heading w-[90%] md:w-[70%]">
-                                Revolutionizing online shopping with seamless navigation, secure transactions, and
-                                personalized experiences.
-                            </div>
-                            <div class="btn-grp">
-
-                                <a href="https://github.com/shubhanshurav/e-Shopping-store.git">
-                                    <i title="GitHubLink" class="fa-brands fa-github icon"></i>
-                                </a>
-                                <a href="https://e-shopping-store.vercel.app/">
-                                    <i title="Live Link" class="fa-brands fa-link icon"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="project-card w-[100%] md:w-[90%] h-[350px] md:h-[400px] m-auto" id="project5">
-                        <div class="project-number project-number-right text-[100px] md:text-[200px]">05</div>
-                        <div class="project-content project-content-left relative">
-                            <div class="project-skills-container">
-                                <img loading='lazy' src="./img/stack/HTML.png" alt="" class="project-skills">
-                                <img loading='lazy' src="./img/stack/CSS.png" alt="" class="project-skills">
-                                <img loading='lazy' src="./img/stack/Javascript.svg" alt="" class="project-skills">
-                                <!-- <img loading='lazy' src="./img/stack/Express.png" alt="" class="project-skills"> -->
-                                <!-- <img loading='lazy' src="./img/stack/NextJsCircle.png" alt="" class="project-skills">
-                                    <img loading='lazy' src="./img/stack/Tailwind.png" alt="" class="project-skills">
-                                    <img loading='lazy' src="./img/stack/NodeJs.svg" alt="" class="project-skills">
-                                    <img loading='lazy' src="./img/stack/MongoDB.svg" alt="" class="project-skills">
-                                    <img loading='lazy' src="./img/stack/Redux.svg" alt="" class="project-skills">
-                                    <img loading='lazy' src="./img/stack/Vercel.svg" alt="" class="project-skills"> -->
-                            </div>
-                            <h2 class="project-heading text-[35px] md:text-[50px] leading-[3rem]">Weather App</h2>
-                            <div class="project-sub-heading w-[90%] md:w-[70%]">
-                                Effortlessly check weather conditions and forecasts with our intuitive weather app.
-                            </div>
-                            <div class="btn-grp">
-
-                                <a href="https://github.com/shubhanshurav/Current-Weather-App">
-                                    <i title="GitHubLink" class="fa-brands fa-github icon"></i>
-                                </a>
-                                <a href="https://shubhanshurav.github.io/Current-Weather-App/">
-                                    <i title="Live Link" class="fa-brands fa-link icon"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+            <div class="feature-foot">
+              <ul class="chips" aria-label="Stack">
+                <li class="chip"><i class="devicon-nextjs-plain" aria-hidden="true"></i>Next.js</li>
+                <li class="chip"><i class="devicon-react-original" aria-hidden="true"></i>React Native</li>
+                <li class="chip"><i class="devicon-typescript-plain" aria-hidden="true"></i>TypeScript</li>
+                <li class="chip"><i class="devicon-firebase-plain" aria-hidden="true"></i>Firebase</li>
+                <li class="chip"><i class="devicon-redux-original" aria-hidden="true"></i>Redux</li>
+                <li class="chip">Razorpay</li>
+              </ul>
+              <div class="plinks">
+                <a class="btn btn--gold btn--sm" href="https://www.revibeindia.com" target="_blank" rel="noopener">Live site<i class="ph ph-arrow-up-right" aria-hidden="true"></i></a>
+              </div>
             </div>
-        </section>
-
-
-        <!-- Skill section -->
-
-        <section id="skills-container">
-            <h1 class="section-heading mb25px ">
-                <span>
-                    <i class="fas fa-chalkboard-teacher"></i>
-                </span>
-                <span class="border-b-4 border-white pb-3"> SKILLS </span>
-            </h1>
-
-            <div class="skills-display flex flex-wrap mb-[20px] md:mb-[30px]">
-                <div class="skill-progress">
-                    <div class="fifty-percent mb-teal">
-                        <div class="skill-name">
-                            <span> Reactjs </span>
-                        </div>
-                    </div>
-                </div>
-                <div class="skill-progress">
-                    <div class="fifty-percent mb-blue">
-                        <div class="skill-name">
-                            <span> NodeJs </span>
-                        </div>
-                    </div>
-                </div>
-                <div class="skill-progress">
-                    <div class="eighty-percent mb-light-purple">
-                        <div class="skill-name">
-                            <span> MongoDB </span>
-                        </div>
-                    </div>
-                </div>
-                <div class="skill-progress">
-                    <div class="eighty-percent mb-blue">
-                        <div class="skill-name">
-                            <span> TailwindCSS </span>
-                        </div>
-                    </div>
-                </div>
-                <div class="skill-progress">
-                    <div class="fifty-percent mb-teal">
-                        <div class="skill-name">
-                            <span> Javascript </span>
-                        </div>
-                    </div>
-                </div>
-                <div class="skill-progress">
-                    <div class="ninty-percent mb-blue">
-                        <div class="skill-name">
-                            <span> Git & Github </span>
-                        </div>
-                    </div>
-                </div>
-                <div class="skill-progress">
-                    <div class="eighty-five-percent mb-orange">
-                        <div class="skill-name">
-                            <span> HTML </span>
-                        </div>
-                    </div>
-                </div>
-                <div class="skill-progress">
-                    <div class="eighty-percent mb-light-purple">
-                        <div class="skill-name">
-                            <span> CSS </span>
-                        </div>
-                    </div>
-                </div>
-                <div class="skill-progress">
-                    <div class="eighty-percent mb-light-purple">
-                        <div class="skill-name">
-                            <span> C++ </span>
-                        </div>
-                    </div>
-                </div>
+          </article>
+        </li>
+        <li class="reveal">
+          <article class="feature feature--flip card lift">
+            <div class="feature-media"><img src="assets/policywings.jpg" alt="PolicyWings home page with insurance categories" width="1440" height="900" loading="lazy"></div>
+            <div class="feature-body">
+              <span class="num" aria-hidden="true">02</span>
+              <p class="ptype">Car insurance platform</p>
+              <h4 class="ptitle">PolicyWings</h4>
+              <dl class="pfacts">
+                <div><dt>What it is</dt><dd>Enter a vehicle number, compare live quotes from several insurers and buy a policy in five steps: vehicle details, plan, proposal, KYC and payment.</dd></div>
+                <div><dt>My part</dt><dd>I worked on the staff CRM: the leads module, document uploads, policy expiry alerts and the customer page that shows all of a person's policies in one place.</dd></div>
+              </dl>
             </div>
-
-            <div id="skills" class="container skill-container p-[1rem] md:p-[5rem]">
-
-                <div class="text-center">
-                    <div class="flex flex-wrap m-auto w-[85%] gap-[1rem] md:gap-[3rem]">
-                        <img src="./img/blob/vector.png" class="blob-style" alt="" />
-                        <img loading='lazy' src="./img/stack/HTML.png" alt="" class="skills-logo" />
-                        <img loading='lazy' src="./img/stack/CSS.png" alt="" class="skills-logo" />
-                        <img loading='lazy' src="./img/stack/Javascript.svg" alt="" class="skills-logo" />
-                        <img loading='lazy' src="./img/stack/React.png" alt="" class="skills-logo" />
-                        <img loading='lazy' src="./img/stack/NodeJs.svg" alt="" class="skills-logo" />
-                        <img loading='lazy' src="./img/stack/Next.svg" alt=""
-                            class="skills-logo bg-yellow-500 p-1 rounded-full" />
-                        <img loading='lazy' src="./img/stack/Redux.svg" alt="" class="skills-logo" />
-                        <img loading='lazy' src="./img/stack/Tailwind.png" alt="" class="skills-logo" />
-                        <img loading='lazy' src="./img/stack/Bootstrap.svg" alt="" class="skills-logo" />
-                        <img loading='lazy' src="./img/stack/MaterialUI.svg" alt="" class="skills-logo" />
-                        <img loading='lazy' src="./img/stack/Express.png" alt="" class="skills-logo" />
-                        <img loading='lazy' src="./img/stack/Git.svg" alt="" class="skills-logo" />
-                        <img loading='lazy' src="./img/stack/Github.svg" alt="" class="skills-logo bg-white rounded" />
-                        <img loading='lazy' src="./img/stack/Graphql.svg" alt="" class="skills-logo" />
-                        <img loading='lazy' src="./img/stack/MongoDB.svg" alt="" class="skills-logo" />
-                        <img loading='lazy' src="./img/stack/Vercel.svg" alt="" class="skills-logo bg-white rounded" />
-                        <img loading='lazy' src="./img/stack/ChartJs.svg" alt="" class="skills-logo" />
-                        <img loading='lazy' src="./img/stack/Bash.svg" alt="" class="skills-logo" />
-                        <img loading='lazy' src="./img/stack/Docker.svg" alt="" class="skills-logo" />
-                        <img loading='lazy' src="./img/stack/K8s.svg" alt="" class="skills-logo" />
-                    </div>
-                </div>
+            <div class="feature-foot">
+              <ul class="chips" aria-label="Stack">
+                <li class="chip"><i class="devicon-nextjs-plain" aria-hidden="true"></i>Next.js</li>
+                <li class="chip"><i class="devicon-nodejs-plain" aria-hidden="true"></i>Node.js</li>
+                <li class="chip"><i class="devicon-express-original" aria-hidden="true"></i>Express.js</li>
+                <li class="chip"><i class="devicon-typescript-plain" aria-hidden="true"></i>TypeScript</li>
+                <li class="chip"><i class="devicon-firebase-plain" aria-hidden="true"></i>Firebase</li>
+                <li class="chip"><i class="devicon-tailwindcss-original" aria-hidden="true"></i>Tailwind CSS</li>
+                <li class="chip">Zod</li>
+              </ul>
+              <div class="plinks">
+                <a class="btn btn--gold btn--sm" href="https://www.policywings.com/" target="_blank" rel="noopener">Live site<i class="ph ph-arrow-up-right" aria-hidden="true"></i></a>
+              </div>
             </div>
+          </article>
+        </li>
+      </ul>
+
+      <h3 class="group-label reveal">Open source and side projects</h3>
+      <ul class="pgrid">
+        <li class="reveal">
+          <article class="pcard card lift">
+            <div class="pcard-media pcard-media--stat">
+              <p class="star-num">350+</p>
+              <ul class="star-meta">
+                <li><i class="ph-fill ph-star" aria-hidden="true"></i>stars on GitHub</li>
+                <li><i class="ph ph-git-fork" aria-hidden="true"></i>80 forks</li>
+              </ul>
             </div>
-
-        </section>
-
-        <section id="contact">
-            <h1 class="section-heading mb-[25px] md:mb-[45px]">
-                <span>
-                    <i class="far fa-address-card"></i>
-                </span>
-                <span class="border-b-4 border-white pb-3"> Contact </span>
-            </h1>
-            <div id="contact-container">
-
-                <div id="contact-form-container">
-                    <form id="contact-form">
-                        <input id="input-name" name="name" type="text" placeholder="Your Name">
-                        <input id="input-email" name="input-email" type="text" required placeholder="Your Email">
-                        <textarea id="input-message" name="input-message" rows="2" cols=40
-                            placeholder="Message"></textarea>
-                        <button class="sub-btn" type="submit">SEND MESSAGE</button>
-                    </form>
-                </div>
+            <div class="pcard-body">
+              <span class="num" aria-hidden="true">03</span>
+              <p class="ptype">Open source notes</p>
+              <h4 class="pname">Interview Preparation Notes</h4>
+              <p class="pdesc">DSA topic notes for interview prep. 350+ stars and 80 forks on GitHub.</p>
+              <ul class="chips" aria-label="Stack">
+                <li class="chip"><i class="devicon-cplusplus-plain" aria-hidden="true"></i>C++</li>
+                <li class="chip">Data Structures</li>
+                <li class="chip">Algorithms</li>
+              </ul>
+              <div class="plinks">
+                <a class="btn btn--ghost btn--sm" href="https://github.com/shubhanshurav/Interview-Preparation-Notes" target="_blank" rel="noopener"><i class="ph ph-github-logo" aria-hidden="true"></i>Code</a>
+              </div>
             </div>
-
-            <div class="text-center social-icons">
-
-                <ul class="horizontal-list">
-
-                    <li>
-                        <a href="https://www.linkedin.com/in/shubhanshu-rao-052320208/" target="_blank">
-                            <i class="fab fa-linkedin-in"></i>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="https://github.com/shubhanshurav" target="_blank">
-                            <i class="fa-brands fa-github"></i>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="https://www.youtube.com/channel/UC0vX0VP2n8l0SbmCvrgWZRg" target="_blank">
-                            <i class="fa-brands fa-youtube"></i>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="https://www.facebook.com/shubhanshu.ravgautam/" target="_blank">
-                            <i class="fa-brands fa-facebook"></i>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="https://www.instagram.com/shubhanshu__rao/" target="_blank">
-                            <i class="fa-brands fa-instagram"></i>
-                        </a>
-                    </li>
-                </ul>
-                <footer>
-                    <div class="footertext">
-                        <h6>Design & developed by Shubhanshu Rao❤️✌️</h6>
-                    </div>
-                </footer>
+          </article>
+        </li>
+        <li class="reveal" style="--d:90ms">
+          <article class="pcard card lift">
+            <div class="pcard-media"><img src="assets/netflixgpt.jpg" alt="NetflixGPT home screen with a featured film" width="1307" height="593" loading="lazy"></div>
+            <div class="pcard-body">
+              <span class="num" aria-hidden="true">04</span>
+              <p class="ptype">Movie browser with GPT search</p>
+              <h4 class="pname">NetflixGPT</h4>
+              <p class="pdesc">A Netflix style movie browser built on the TMDB API, with a GPT search that suggests films from a plain text prompt.</p>
+              <ul class="chips" aria-label="Stack">
+                <li class="chip"><i class="devicon-react-original" aria-hidden="true"></i>React</li>
+                <li class="chip"><i class="devicon-redux-original" aria-hidden="true"></i>Redux</li>
+                <li class="chip"><i class="devicon-tailwindcss-original" aria-hidden="true"></i>Tailwind CSS</li>
+                <li class="chip">OpenAI API</li>
+                <li class="chip">TMDB API</li>
+              </ul>
+              <div class="plinks">
+                <a class="btn btn--ghost btn--sm" href="https://shubhanshu-netflixgpt.vercel.app/" target="_blank" rel="noopener">Live<i class="ph ph-arrow-up-right" aria-hidden="true"></i></a>
+                <a class="btn btn--ghost btn--sm" href="https://github.com/shubhanshurav/NetflixGPT" target="_blank" rel="noopener"><i class="ph ph-github-logo" aria-hidden="true"></i>Code</a>
+              </div>
             </div>
-        </section>
+          </article>
+        </li>
+        <li class="reveal">
+          <article class="pcard card lift">
+            <div class="pcard-media"><img src="assets/eshop.jpg" alt="eShopping Store home page with a deals banner" width="1273" height="605" loading="lazy"></div>
+            <div class="pcard-body">
+              <span class="num" aria-hidden="true">05</span>
+              <p class="ptype">Online store</p>
+              <h4 class="pname">eShopping Store</h4>
+              <p class="pdesc">An online store built with MongoDB, Express, React and Node.js.</p>
+              <ul class="chips" aria-label="Stack">
+                <li class="chip"><i class="devicon-mongodb-plain" aria-hidden="true"></i>MongoDB</li>
+                <li class="chip"><i class="devicon-express-original" aria-hidden="true"></i>Express.js</li>
+                <li class="chip"><i class="devicon-react-original" aria-hidden="true"></i>React</li>
+                <li class="chip"><i class="devicon-nodejs-plain" aria-hidden="true"></i>Node.js</li>
+              </ul>
+              <div class="plinks">
+                <a class="btn btn--ghost btn--sm" href="https://e-shopping-store.vercel.app/" target="_blank" rel="noopener">Live<i class="ph ph-arrow-up-right" aria-hidden="true"></i></a>
+                <a class="btn btn--ghost btn--sm" href="https://github.com/shubhanshurav/e-Shopping-store" target="_blank" rel="noopener"><i class="ph ph-github-logo" aria-hidden="true"></i>Code</a>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li class="reveal" style="--d:90ms">
+          <article class="pcard card lift">
+            <div class="pcard-media"><img src="assets/teclearn.jpg" alt="TecLearn landing page for online coding courses" width="1314" height="617" loading="lazy"></div>
+            <div class="pcard-body">
+              <span class="num" aria-hidden="true">06</span>
+              <p class="ptype">Learning platform</p>
+              <h4 class="pname">TecLearn</h4>
+              <p class="pdesc">A learning platform for online courses, built with React, Node.js, Express and MongoDB.</p>
+              <ul class="chips" aria-label="Stack">
+                <li class="chip"><i class="devicon-react-original" aria-hidden="true"></i>React</li>
+                <li class="chip"><i class="devicon-nodejs-plain" aria-hidden="true"></i>Node.js</li>
+                <li class="chip"><i class="devicon-express-original" aria-hidden="true"></i>Express.js</li>
+                <li class="chip"><i class="devicon-mongodb-plain" aria-hidden="true"></i>MongoDB</li>
+                <li class="chip"><i class="devicon-tailwindcss-original" aria-hidden="true"></i>Tailwind CSS</li>
+              </ul>
+              <div class="plinks">
+                <a class="btn btn--ghost btn--sm" href="https://edtech-iet.vercel.app/" target="_blank" rel="noopener">Live<i class="ph ph-arrow-up-right" aria-hidden="true"></i></a>
+                <a class="btn btn--ghost btn--sm" href="https://github.com/shubhanshurav/TecLearn-Educational-Website" target="_blank" rel="noopener"><i class="ph ph-github-logo" aria-hidden="true"></i>Code</a>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li class="reveal">
+          <article class="pcard card lift">
+            <div class="pcard-media"><img src="assets/youtube.jpg" alt="YouTube Clone video grid with a sidebar" width="1297" height="596" loading="lazy"></div>
+            <div class="pcard-body">
+              <span class="num" aria-hidden="true">07</span>
+              <p class="ptype">Video browsing app</p>
+              <h4 class="pname">YouTube Clone</h4>
+              <p class="pdesc">A YouTube style video browsing app built with React, Redux and Tailwind CSS.</p>
+              <ul class="chips" aria-label="Stack">
+                <li class="chip"><i class="devicon-react-original" aria-hidden="true"></i>React</li>
+                <li class="chip"><i class="devicon-redux-original" aria-hidden="true"></i>Redux</li>
+                <li class="chip"><i class="devicon-tailwindcss-original" aria-hidden="true"></i>Tailwind CSS</li>
+              </ul>
+              <div class="plinks">
+                <a class="btn btn--ghost btn--sm" href="https://shubhanshu-youtube.vercel.app/" target="_blank" rel="noopener">Live<i class="ph ph-arrow-up-right" aria-hidden="true"></i></a>
+                <a class="btn btn--ghost btn--sm" href="https://github.com/shubhanshurav/My-YouTube" target="_blank" rel="noopener"><i class="ph ph-github-logo" aria-hidden="true"></i>Code</a>
+              </div>
+            </div>
+          </article>
+        </li>
+        <li class="reveal" style="--d:90ms">
+          <article class="pcard card lift">
+            <div class="pcard-media pcard-media--stat">
+              <p class="star-num">28</p>
+              <ul class="star-meta">
+                <li><i class="ph-fill ph-star" aria-hidden="true"></i>stars on GitHub</li>
+              </ul>
+            </div>
+            <div class="pcard-body">
+              <span class="num" aria-hidden="true">08</span>
+              <p class="ptype">Open source notes</p>
+              <h4 class="pname">DOT Batch</h4>
+              <p class="pdesc">Code and notes from the DOT Batch web development course.</p>
+              <ul class="chips" aria-label="Stack">
+                <li class="chip"><i class="devicon-html5-plain" aria-hidden="true"></i>HTML</li>
+                <li class="chip"><i class="devicon-css3-plain" aria-hidden="true"></i>CSS</li>
+                <li class="chip"><i class="devicon-javascript-plain" aria-hidden="true"></i>JavaScript</li>
+              </ul>
+              <div class="plinks">
+                <a class="btn btn--ghost btn--sm" href="https://github.com/shubhanshurav/DOT-BATCH" target="_blank" rel="noopener"><i class="ph ph-github-logo" aria-hidden="true"></i>Code</a>
+              </div>
+            </div>
+          </article>
+        </li>
+      </ul>
+    </div>
+  </section>
 
-    </main>
+  <section class="section section--band" id="skills">
+    <div class="container">
+      <header class="sec-head reveal"><h2 class="sec-title"><i class="ph-fill ph-stack" aria-hidden="true"></i>Skills</h2></header>
+      <ul class="skills-grid">
+        <li class="reveal">
+          <div class="skill-panel card lift">
+            <div class="skill-head"><span class="icon-plate" aria-hidden="true"><i class="ph ph-code"></i></span><h3>Languages</h3></div>
+            <ul class="chips">
+              <li class="chip"><i class="devicon-javascript-plain" aria-hidden="true"></i>JavaScript</li>
+              <li class="chip"><i class="devicon-typescript-plain" aria-hidden="true"></i>TypeScript</li>
+              <li class="chip"><i class="devicon-cplusplus-plain" aria-hidden="true"></i>C/C++</li>
+            </ul>
+          </div>
+        </li>
+        <li class="reveal" style="--d:70ms">
+          <div class="skill-panel card lift">
+            <div class="skill-head"><span class="icon-plate" aria-hidden="true"><i class="ph ph-device-mobile"></i></span><h3>Frontend</h3></div>
+            <ul class="chips">
+              <li class="chip"><i class="devicon-nextjs-plain" aria-hidden="true"></i>Next.js</li>
+              <li class="chip"><i class="devicon-react-original" aria-hidden="true"></i>React.js</li>
+              <li class="chip"><i class="devicon-react-original" aria-hidden="true"></i>React Native</li>
+              <li class="chip"><i class="devicon-tailwindcss-original" aria-hidden="true"></i>Tailwind CSS</li>
+              <li class="chip"><i class="devicon-redux-original" aria-hidden="true"></i>Redux</li>
+              <li class="chip">ShadCN UI</li>
+            </ul>
+          </div>
+        </li>
+        <li class="reveal" style="--d:140ms">
+          <div class="skill-panel card lift">
+            <div class="skill-head"><span class="icon-plate" aria-hidden="true"><i class="ph ph-terminal-window"></i></span><h3>Backend</h3></div>
+            <ul class="chips">
+              <li class="chip"><i class="devicon-nodejs-plain" aria-hidden="true"></i>Node.js</li>
+              <li class="chip"><i class="devicon-express-original" aria-hidden="true"></i>Express.js</li>
+              <li class="chip"><i class="devicon-firebase-plain" aria-hidden="true"></i>Firebase</li>
+              <li class="chip">REST APIs</li>
+            </ul>
+          </div>
+        </li>
+        <li class="reveal">
+          <div class="skill-panel card lift">
+            <div class="skill-head"><span class="icon-plate" aria-hidden="true"><i class="ph ph-database"></i></span><h3>Databases</h3></div>
+            <ul class="chips">
+              <li class="chip"><i class="devicon-mongodb-plain" aria-hidden="true"></i>MongoDB</li>
+              <li class="chip"><i class="devicon-firebase-plain" aria-hidden="true"></i>Firestore</li>
+              <li class="chip"><i class="devicon-mysql-original" aria-hidden="true"></i>MySQL</li>
+            </ul>
+          </div>
+        </li>
+        <li class="reveal" style="--d:70ms">
+          <div class="skill-panel card lift">
+            <div class="skill-head"><span class="icon-plate" aria-hidden="true"><i class="ph ph-cloud"></i></span><h3>Cloud and DevOps</h3></div>
+            <ul class="chips">
+              <li class="chip"><i class="devicon-amazonwebservices-plain-wordmark" aria-hidden="true"></i>AWS</li>
+              <li class="chip"><i class="devicon-docker-plain" aria-hidden="true"></i>Docker</li>
+              <li class="chip"><i class="devicon-terraform-plain" aria-hidden="true"></i>Terraform</li>
+              <li class="chip"><i class="devicon-githubactions-plain" aria-hidden="true"></i>GitHub Actions</li>
+              <li class="chip">CI/CD</li>
+            </ul>
+          </div>
+        </li>
+        <li class="reveal" style="--d:140ms">
+          <div class="skill-panel card lift">
+            <div class="skill-head"><span class="icon-plate" aria-hidden="true"><i class="ph ph-wrench"></i></span><h3>Tools</h3></div>
+            <ul class="chips">
+              <li class="chip"><i class="devicon-git-plain" aria-hidden="true"></i>Git</li>
+              <li class="chip"><i class="devicon-github-original" aria-hidden="true"></i>GitHub</li>
+              <li class="chip"><i class="devicon-postman-plain" aria-hidden="true"></i>Postman</li>
+              <li class="chip"><i class="devicon-vscode-plain" aria-hidden="true"></i>Visual Studio Code</li>
+              <li class="chip"><i class="devicon-androidstudio-plain" aria-hidden="true"></i>Android Studio</li>
+              <li class="chip"><i class="devicon-xcode-plain" aria-hidden="true"></i>Xcode</li>
+              <li class="chip">Vercel</li>
+              <li class="chip">Render</li>
+              <li class="chip"><i class="devicon-netlify-plain" aria-hidden="true"></i>Netlify</li>
+            </ul>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
 
+  <section class="section" id="education">
+    <div class="container">
+      <header class="sec-head reveal"><h2 class="sec-title"><i class="ph-fill ph-graduation-cap" aria-hidden="true"></i>Education</h2></header>
+      <article class="edu card reveal">
+        <div class="edu-main">
+          <div class="logo-plate"><img src="assets/university.png" alt="Dr. Bhimrao Ambedkar University logo" width="316" height="316" loading="lazy"></div>
+          <div>
+            <h3>Dr. Bhimrao Ambedkar University, Agra</h3>
+            <p class="edu-degree">B.Tech in Computer Science and Engineering</p>
+            <ul class="chips">
+              <li class="chip"><i class="ph ph-calendar-blank" aria-hidden="true"></i>2020 to 2024</li>
+              <li class="chip"><i class="ph ph-graduation-cap" aria-hidden="true"></i>CGPA 7.4 / 10</li>
+            </ul>
+          </div>
+        </div>
+        <div class="edu-certs">
+          <h3>Certificates</h3>
+          <ul class="cert-list">
+            <li><span class="icon-plate" aria-hidden="true"><i class="ph ph-certificate"></i></span>Meta Front End Developer Certificate</li>
+            <li><span class="icon-plate" aria-hidden="true"><i class="ph ph-certificate"></i></span>Meta Back End Developer Certificate</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
 
-    <script src="https://kit.fontawesome.com/6b9872cb6b.js" crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
-        crossorigin="anonymous"></script>
-    <script src="index.js"></script>
+  <section class="section section--band" id="contact">
+    <div class="container contact-grid">
+      <div class="reveal">
+        <header class="sec-head sec-head--left"><h2 class="sec-title"><i class="ph-fill ph-envelope-simple" aria-hidden="true"></i>Let's work together</h2></header>
+        <p class="contact-text">I'm open to full stack, mobile and backend roles. Email is the fastest way to reach me.</p>
+        <ul class="contact-list">
+          <li><a href="mailto:shubhanshurao7037@gmail.com">
+            <span class="icon-plate" aria-hidden="true"><i class="ph ph-envelope-simple"></i></span>
+            <span class="contact-item"><span class="contact-label">Email</span><span class="contact-value">shubhanshurao7037@gmail.com</span></span>
+            <i class="ph ph-arrow-up-right contact-arrow" aria-hidden="true"></i>
+          </a></li>
+          <li><a href="tel:+917505879416">
+            <span class="icon-plate" aria-hidden="true"><i class="ph ph-phone"></i></span>
+            <span class="contact-item"><span class="contact-label">Phone</span><span class="contact-value">+91 7505879416</span></span>
+            <i class="ph ph-arrow-up-right contact-arrow" aria-hidden="true"></i>
+          </a></li>
+          <li><a href="https://github.com/shubhanshurav" target="_blank" rel="noopener">
+            <span class="icon-plate" aria-hidden="true"><i class="ph ph-github-logo"></i></span>
+            <span class="contact-item"><span class="contact-label">GitHub</span><span class="contact-value">github.com/shubhanshurav</span></span>
+            <i class="ph ph-arrow-up-right contact-arrow" aria-hidden="true"></i>
+          </a></li>
+          <li><a href="https://www.linkedin.com/in/shubhanshurao/" target="_blank" rel="noopener">
+            <span class="icon-plate" aria-hidden="true"><i class="ph ph-linkedin-logo"></i></span>
+            <span class="contact-item"><span class="contact-label">LinkedIn</span><span class="contact-value">linkedin.com/in/shubhanshurao</span></span>
+            <i class="ph ph-arrow-up-right contact-arrow" aria-hidden="true"></i>
+          </a></li>
+          <li><a href="https://twitter.com/shubhanshu_rao" target="_blank" rel="noopener">
+            <span class="icon-plate" aria-hidden="true"><i class="ph ph-x-logo"></i></span>
+            <span class="contact-item"><span class="contact-label">X</span><span class="contact-value">@shubhanshu_rao</span></span>
+            <i class="ph ph-arrow-up-right contact-arrow" aria-hidden="true"></i>
+          </a></li>
+        </ul>
+      </div>
+      <form class="form card reveal" id="contact-form" novalidate style="--d:100ms">
+        <h3 class="form-title">Send a message</h3>
+        <div class="field">
+          <label for="cf-name">Name</label>
+          <input id="cf-name" name="name" type="text" autocomplete="name" aria-describedby="cf-name-error">
+          <p class="field-error" id="cf-name-error" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="cf-email">Email</label>
+          <input id="cf-email" name="email" type="email" autocomplete="email" aria-describedby="cf-email-error">
+          <p class="field-error" id="cf-email-error" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="cf-message">Message</label>
+          <textarea id="cf-message" name="message" rows="5" aria-describedby="cf-message-error"></textarea>
+          <p class="field-error" id="cf-message-error" aria-live="polite"></p>
+        </div>
+        <button class="btn btn--gold form-submit" type="submit">Send message<i class="ph ph-paper-plane-tilt" aria-hidden="true"></i></button>
+        <p class="form-status" role="status" hidden></p>
+      </form>
+    </div>
+  </section>
+</main>
 
+<footer class="site-footer">
+  <div class="container">
+    <ul class="footer-social">
+      <li><a class="icon-btn" href="https://github.com/shubhanshurav" target="_blank" rel="noopener" aria-label="GitHub"><i class="ph ph-github-logo" aria-hidden="true"></i></a></li>
+      <li><a class="icon-btn" href="https://www.linkedin.com/in/shubhanshurao/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="ph ph-linkedin-logo" aria-hidden="true"></i></a></li>
+      <li><a class="icon-btn" href="https://twitter.com/shubhanshu_rao" target="_blank" rel="noopener" aria-label="X"><i class="ph ph-x-logo" aria-hidden="true"></i></a></li>
+      <li><a class="icon-btn" href="mailto:shubhanshurao7037@gmail.com" aria-label="Email"><i class="ph ph-envelope-simple" aria-hidden="true"></i></a></li>
+    </ul>
+    <p class="footer-line">Designed and built by Shubhanshu Rao. 2026.</p>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const CONTACT_EMAIL = 'shubhanshurao7037@gmail.com';
+  const header = document.querySelector('.site-header');
+  const menuButton = document.querySelector('.menu-btn');
+  const menu = document.getElementById('site-menu');
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const supportsObserver = 'IntersectionObserver' in window;
+
+  const isMenuOpen = () => menuButton.getAttribute('aria-expanded') === 'true';
+
+  const setMenu = (open) => {
+    menu.classList.toggle('is-open', open);
+    header.classList.toggle('menu-open', open);
+    menuButton.setAttribute('aria-expanded', String(open));
+    menuButton.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    menuButton.firstElementChild.className = open ? 'ph ph-x' : 'ph ph-list';
+  };
+
+  const initMenu = () => {
+    menuButton.addEventListener('click', () => setMenu(!isMenuOpen()));
+    document.addEventListener('keydown', (event) => {
+      if (event.key !== 'Escape' || !isMenuOpen()) return;
+      setMenu(false);
+      menuButton.focus();
+    });
+    window.matchMedia('(min-width: 768px)').addEventListener('change', () => setMenu(false));
+  };
+
+  const initAnchors = () => {
+    document.querySelectorAll('a[href^="#"]:not(.skip-link)').forEach((link) => {
+      link.addEventListener('click', (event) => {
+        const target = document.querySelector(link.getAttribute('href'));
+        if (!target) return;
+        event.preventDefault();
+        setMenu(false);
+        target.scrollIntoView({ behavior: reducedMotion.matches ? 'auto' : 'smooth', block: 'start' });
+      });
+    });
+  };
+
+  const initHeader = () => {
+    if (!supportsObserver) return;
+    const observer = new IntersectionObserver(([entry]) => {
+      header.classList.toggle('is-compact', !entry.isIntersecting);
+    });
+    observer.observe(document.querySelector('.top-sentinel'));
+  };
+
+  const initReveals = () => {
+    const nodes = document.querySelectorAll('.reveal');
+    if (!supportsObserver) {
+      nodes.forEach((node) => node.classList.add('is-in'));
+      return;
+    }
+    const observer = new IntersectionObserver((entries) => {
+      entries.filter((entry) => entry.isIntersecting).forEach((entry) => {
+        entry.target.classList.add('is-in');
+        observer.unobserve(entry.target);
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -6% 0px' });
+    nodes.forEach((node) => observer.observe(node));
+  };
+
+  const initSectionTracking = () => {
+    if (!supportsObserver) return;
+    const links = [...document.querySelectorAll('.nav-link')];
+    const markCurrent = (sectionId) => {
+      links.forEach((link) => {
+        if (link.getAttribute('href') === `#${sectionId}`) link.setAttribute('aria-current', 'true');
+        else link.removeAttribute('aria-current');
+      });
+    };
+    const observer = new IntersectionObserver((entries) => {
+      entries.filter((entry) => entry.isIntersecting).forEach((entry) => markCurrent(entry.target.id));
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    document.querySelectorAll('main > section[id]').forEach((section) => observer.observe(section));
+  };
+
+  const initContactForm = () => {
+    const form = document.getElementById('contact-form');
+    const status = form.querySelector('.form-status');
+    const rules = {
+      name: (value) => (value.length >= 2 ? '' : 'Please enter your name.'),
+      email: (value) => (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value) ? '' : 'Please enter a valid email address.'),
+      message: (value) => (value.length >= 10 ? '' : 'Please write at least 10 characters.'),
+    };
+
+    const validateField = (field) => {
+      const problem = rules[field.name](field.value.trim());
+      document.getElementById(`${field.id}-error`).textContent = problem;
+      field.setAttribute('aria-invalid', String(Boolean(problem)));
+      return !problem;
+    };
+
+    form.addEventListener('input', (event) => {
+      if (event.target.getAttribute('aria-invalid') === 'true') validateField(event.target);
+    });
+
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const fields = Object.keys(rules).map((fieldName) => form.elements[fieldName]);
+      const invalidFields = fields.filter((field) => !validateField(field));
+      if (invalidFields.length > 0) {
+        status.hidden = true;
+        invalidFields[0].focus();
+        return;
+      }
+      const [name, email, message] = fields.map((field) => field.value.trim());
+      const subject = encodeURIComponent(`Portfolio message from ${name}`);
+      const body = encodeURIComponent(`${message}\n\nFrom: ${name}\nReply to: ${email}`);
+      window.location.href = `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`;
+      status.textContent = 'Thanks. Your mail app should open with the message filled in.';
+      status.hidden = false;
+    });
+  };
+
+  initMenu();
+  initAnchors();
+  initHeader();
+  initReveals();
+  initSectionTracking();
+  initContactForm();
+})();
+</script>
 </body>
-
 </html>
